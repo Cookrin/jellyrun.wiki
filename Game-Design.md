@@ -110,7 +110,7 @@ Determine what other polish is needed
 
 Implement the user test
 
-## Week 5 (8/10 - 8/14/2014)
+## Week 5 (8/10 - 8/14/2015)
 
 Polish the design
 
