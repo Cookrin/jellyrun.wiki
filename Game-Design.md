@@ -1,17 +1,18 @@
 # Objective
 
-In this running game, move the player(jellyfish) forward and escape from bullets' attack to earn scores by tapping or swiping the screen. There are no Levels but several enemies(fishes)' attack patterns. The game focuses on of reflex based challenges. It features a beautiful sea world and creates water reflections when the jelly is moving. Also should create a game lobby to access to the single play mode or the multiplay mode in which should match two persons to play together.
+In this running game, move the player(jellyfish) forward and escape from bullets' attack to earn scores by tapping or swiping the screen. There are no Levels but several enemies(fishes)' attack patterns. The game focuses on reflex based challenges. It features a beautiful sea world and creates water reflections when the jelly is moving. Also should create a game lobby to access to the single play mode or the multiplay mode in which should match two persons to play together.
 
 # Gameplay Mechanics
 
-The world contains the jellyfish, fishes, and backgrounds. The world background can be changed randomly in each play. The jellyfish can move and kill the fishes by its skills. Fishes move in several patterns and kill the jellyfish by hitting it. The jellyfish's skill is reborn in 60 seconds and can be launched by tapping the jellyfish.
-The skill can benefit the player in a certain way.
+The world contains the jellyfish, fishes, and backgrounds. The world background can be changed randomly in each play. 
+The jellyfish can move and kill the fishes by its skills. The jellyfish's skill is reborn by getting specific items and can be launched by tapping the jellyfish. It will move in a circle that your swipe. The skill can benefit the player in a certain way, such as killing or freezing all the fishes, speeding up without getting hit, etc.
+Fishes move in several patterns and kill the jellyfish by hitting it. 
 
 # Level Design
 
-There are no levels but random mechanics to launch the attacks.  
+There are no levels but random mechanics to launch the attacks.
 
-The game tutorial should test the users with different fishes' attack patterns. Teach them how to escape from fishes' attack and game is over when got hit. The attack patterns can be combined and appeared randomly and shoot toward the player to create a more challenging experience.
+The game tutorial will take less than 1 minute and should test the users with different fishes' attack patterns. Teach them how to escape from fishes' attack and that game is over when got hit. The attack patterns can be combined and appear randomly and shoot toward the player to create a more challenging experience.
 
 # Technical
 
@@ -79,6 +80,8 @@ Buttons
 7/23 Implement the attack patterns and combine them
 
 7/24 Make the player got killed when got hit by the enemy
+
+7/24 Create App Icon
 
 ## Week 3 (7/27 - 7/31/2015)
 
