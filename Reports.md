@@ -38,6 +38,10 @@ I would like to add this to my game later.
 ###Liked -
 
 ###Learned -
+・get a better understanding of pointer and scheduler
+・learn to use sketch
+・add the touch handling of the character (tap to move)
+・play other bullets' blowing games and design 5 patterns of fishes' attack
 
 ###Lacked -
 
