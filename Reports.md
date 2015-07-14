@@ -27,6 +27,7 @@ I would like to add this to my game later.
 
 ###Lacked -
 ・create the 1x, 2x, 3x, 4x images of backgrounds, characters, buttons for test
+・create a multi-layer background
 
 ###Longed for -
 ・add the touch handling of the character
