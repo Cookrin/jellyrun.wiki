@@ -50,7 +50,7 @@ I would like to add this to my game later.
 ###Liked -
 
 ###Learned -
-・get a better understanding of pointer and scheduler
+・get a better understanding of label, pointer and scheduler
 
 ・learn to use sketch
 
