@@ -6,8 +6,11 @@ Create a branch called moveJelly to achieve that when tapping the Jellyfish, it 
 
 ### (Milestone for the week)
 ・Create the gameplay scene
+
 ・Create the player and the enemy
+
 ・Tap the position and swipe the root the player to move
+
 ・Design the enemies' attack patterns
 
 #2.  Daily Review
@@ -19,19 +22,27 @@ I would like to add this to my game later.
 
 ###Learned -       
 ・create a cocos2d-x project
+
 ・git ignore files like .png
+
 ・iPhone solutions
+
 ・how to create a scene and use Scene Manager 
+
 ・how to return to a scene by touching the button
+
 ・create a background Sprite
 
 ###Lacked -
 ・create the 1x, 2x, 3x, 4x images of backgrounds, characters, buttons for test
+
 ・create a multi-layer background
 
 ###Longed for -
 ・add the touch handling of the character
+
 ・get a better understanding of pointer and scheduler
+
 ・learn to use sketch
 
 ##2.2 Tue
@@ -40,8 +51,11 @@ I would like to add this to my game later.
 
 ###Learned -
 ・get a better understanding of pointer and scheduler
+
 ・learn to use sketch
+
 ・add the touch handling of the character (tap to move)
+
 ・play other bullets' blowing games and design 5 patterns of fishes' attack
 
 ###Lacked -
@@ -76,4 +90,4 @@ I would like to add this to my game later.
 ###Longed for -
            
 #3.  Week Review
-    Did you accomplish your goals for the week?  Why or why not?
+Did you accomplish your goals for the week?  Why or why not?
