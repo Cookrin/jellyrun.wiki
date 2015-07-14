@@ -56,7 +56,8 @@ I would like to add this to my game later.
 
 ・add the touch handling of the character (tap to move)
 
-・play other bullets' blowing games and design 5 patterns of fishes' attack
+・play other bullets' blowing games and design basic patterns of fishes' attack
+![](https://app.box.com/s/uiinl737sj32nats2lgqtl64tvvim9g5)
 
 ###Lacked -
 
