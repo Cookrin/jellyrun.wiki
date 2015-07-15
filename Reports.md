@@ -64,18 +64,23 @@ I would like to add this to my game later.
 ・learn to use sketch (create the background)
 
 ###Longed for -
+・Stop moving when the outline of jellyfish go outside the screen
+
 ・swipe and move the jellyfish
 
 ・play other bullets' blowing games and design the fishes' attack patterns better
 
 ・Add water reflection when touching the screen
 
-・Stop moving when the outline of jellyfish go outside the screen
-
 ##2.3 Wed
 ###Liked -
 
 ###Learned -
+・Stop moving when the outline of jellyfish go outside the screen
+
+・swipe and move the jellyfish
+
+・play other bullets' blowing games and design the fishes' attack patterns better
 
 ###Lacked -
 
