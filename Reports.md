@@ -36,7 +36,7 @@ I would like to add this to my game later.
 ###Lacked -
 ・create the 1x, 2x, 3x, 4x images of backgrounds, characters, buttons for test
 
-・create a multi-layer background
+・create a multi-layer background **after MVP**
 
 ###Longed for -
 ・add the touch handling of the character
@@ -74,7 +74,7 @@ I would like to add this to my game later.
 
 ・play other bullets' blowing games and design the fishes' attack patterns better
 
-・Add water reflection when touching the screen
+・Add water reflection when touching the screen **after MVP**
 
 ##2.3 Wed
 ###Liked -
