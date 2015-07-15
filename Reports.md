@@ -53,8 +53,6 @@ I would like to add this to my game later.
 ###Learned -
 ・get a better understanding of creating label and touch
 
-・learn to use sketch (create the background)
-
 ・touch and move the jellyfish by using touch and update (tap to move)
 
 ・play other bullets' blowing games and design basic patterns of fishes' attack
@@ -62,6 +60,8 @@ I would like to add this to my game later.
 
 ###Lacked -
 ・learn pointer, scheduler and update
+
+・learn to use sketch (create the background)
 
 ###Longed for -
 ・swipe and move the jellyfish
