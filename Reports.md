@@ -51,6 +51,10 @@ I would like to add this to my game later.
 ・It was great to play basketball again after several years! It reminded me of the wonderful college years!
 
 ###Learned -
+・Lecture: Developer Mindset
+
+・Lecture: Respecting Copyright -> better to create my own images
+
 ・get a better understanding of creating label and touch
 
 ・touch and move the jellyfish by using touch and update (tap to move)
