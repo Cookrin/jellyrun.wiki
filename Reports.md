@@ -48,20 +48,25 @@ I would like to add this to my game later.
 ##2.2 Tue
 
 ###Liked -
+・It was great to play basketball again after several years! It reminded me of the wonderful college years!
 
 ###Learned -
-・get a better understanding of label, pointer and scheduler
+・get a better understanding of creating label and touch
 
-・learn to use sketch
+・learn to use sketch (create the background)
 
-・add the touch handling of the character (tap to move)
+・touch and move the jellyfish by using touch and update (tap to move)
 
 ・play other bullets' blowing games and design basic patterns of fishes' attack
 [https://app.box.com/s/uiinl737sj32nats2lgqtl64tvvim9g5](https://app.box.com/s/uiinl737sj32nats2lgqtl64tvvim9g5)
 
 ###Lacked -
+・learn pointer, scheduler and update
 
 ###Longed for -
+・swipe and move the jellyfish
+
+・play other bullets' blowing games and design the fishes' attack patterns better
 
 ##2.3 Wed
 ###Liked -
