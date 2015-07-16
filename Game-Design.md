@@ -65,62 +65,64 @@ Backgrounds
 Buttons
 
 # MVP Milestones
-## Week 1 (7/13 - 7/17/2015) 
+## Week 1 (7/13 - 7/17/2015) - finishing the basic scene and Jellyfish's movement
 
-7/13 Create the gameplay scene
+・[done]Create the gameplay scene(including  the return-to-lobby button)
 
-7/13 Create the player and the enemy
+・[done]Create the Lobby(including  the Single Player and Multiplayer buttons)
 
-7/16 Tap and swipe the player to move
+・[done]Tap and swipe Jellyfish to move
 
-7/17 design the enemies' attack patterns
+・[done]Make Jellyfish collide when hitting the walls
+
+・[open]Make the background auto move ahead
+
+・[wip]Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
+
+・[wip]Design the enemies' attack patterns and implement at least 2 patterns
 
 ## Week 2 (7/20 - 7/24/2015) - finishing a playable build
 
-7/23 Implement the attack patterns and combine them
+・[open]Implement the attack patterns and combine them(give Jellyfish some escaping ways)
 
-7/24 Make the player got killed when got hit by the enemy
+・[open]Make the player got killed when got hit by the enemy
 
-7/24 Create App Icon
+・[open]Make Jellyfish got killed when stay behind
 
-## Week 3 (7/27 - 7/31/2015)
+・[open]Update the player's highest score and the accumulative times of Death
 
-Implement the user test
+・[open]Add a gameover scene to show the highest score and the Death's times 
 
-7/27 Create the lobby scene
+## Week 3 (7/27 - 7/31/2015) - finishing the multiplay mode
 
-7/27 Add the multiplay mode
+・[open]Implement the user test of single player mode and determine how to improve
 
-7/29 Tutorial
+・[open]Add the multiplay mode
 
-7/30 Save user data -- the highest score
+・[open]Make the Tutorial
 
-7/31 Finish and polish the gameplay
+・[open]Create App Icon
 
-## Week 4 (8/3 - 8/7/2015) - finishing core gameplay
+## Week 4 (8/3 - 8/7/2015) - finishing polishing the game
 
-Refine the gameplay
+・[open]Implement the user test
 
-8/3 Make the jellyfish animation when it swims and die
+・[open]implement the API of leaderboard
 
-8/3 Screenshots when the jellyfish dies
+・[open]Make the jellyfish animation when it swims and die
 
-8/5 Make the fishes animation when they swim and hit the jellyfish
+・[open]Screenshots when the jellyfish dies
 
-8/7 Add the sound of gameplay
+・[open]Make the fishes animation when they swim and hit the jellyfish
 
-Determine what other polish is needed
-
-Implement the user test
+・[open]Add the sound of gameplay
 
 ## Week 5 (8/10 - 8/14/2015)
 
-Polish the design
+・[open]refine the game play and refactor my code
 
-Refine the gameplay
+・[open]Write game description for App store
 
-Write game description for App store
+・[open]Confirm if Android release is feasible
 
-Confirm if Android release is feasible
-
-Launch the game
+・[open]register launching the game
