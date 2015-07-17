@@ -78,6 +78,7 @@ I would like to add this to my game later.
 
 ##2.3 Wed
 ###Liked -
+・Glad to get progress of controlling the actions of the Jellyfish. 
 
 ###Learned -
 ・Stop moving when the outline of jellyfish go outside the screen
@@ -87,26 +88,45 @@ I would like to add this to my game later.
 ・play other bullets' blowing games and design the fishes' attack patterns better
 
 ###Lacked -
+・A bug: when the jellyfish stay near the wall, I can not move it by touch close to the wall. 
+
+・Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
 
 ###Longed for -
+・Add Jellyfish and fishes moving animations
 
 ##2.4 Thu
 ###Liked -
+・GII office was so relaxable and I enjoyed the BBQ near the sea.
 
 ###Learned -
+・learned to use Sketch3 - basic functions of Sketch3
+
+・fixed the bug of yesterday
 
 ###Lacked -
+・Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
 
 ###Longed for -
+・Make the background auto move ahead
+
+・When fish falls behind and gets close to the left wall, it dies and trigger game-over
+
+・Add Jellyfish and fishes moving animations
 
 ##2.5 Fri
 ###Liked -
 
 ###Learned -
+・Make the background auto move ahead
+
+・Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
+
+・Design the enemies' attack patterns and implement at least 2 patterns
 
 ###Lacked -
 
 ###Longed for -
-           
+
 #3.  Week Review
 Did you accomplish your goals for the week?  Why or why not?
