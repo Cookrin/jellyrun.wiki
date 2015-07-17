@@ -118,15 +118,36 @@ I would like to add this to my game later.
 ###Liked -
 
 ###Learned -
-・Make the background auto move ahead
+・Create the attack and safe columns and get them randomly
 
-・Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
+・・In the attack column, fish will appear randomly on top or bottom and move ahead
 
-・Design the enemies' attack patterns and implement at least 2 patterns
+・・In the safe column, fish will not appear so the Jelly is safe
+
+・If fish and Jelly collide, trigger game-over
 
 ###Lacked -
 
 ###Longed for -
+
+##2.6 Weekend
+###Liked -
+
+###Learned -
+・Make the background(the map) auto move ahead and repeat the map
+
+・When fish falls behind and gets close to the left wall, it dies and trigger game-over
+
+・Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
+
+・Add Jellyfish and fishes moving animations
+
+###Lacked -
+
+###Longed for -
+・Add water reflection when touching the screen **after MVP**
+
+・create a multi-layer background **after MVP**
 
 #3.  Week Review
 Did you accomplish your goals for the week?  Why or why not?
