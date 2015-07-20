@@ -84,6 +84,7 @@ Buttons
 ## Week 2 (7/20 - 7/24/2015) - finishing a playable build
 
 ・[open]Implement the attack patterns(horizontal, follow, etc) and combine them
+
 ・・Do not forget to give Jellyfish some escaping ways!!!
 
 ・[open]Make the player got killed when got hit by the enemy
