@@ -22,6 +22,8 @@ Lobby
 
 GameScene
 
+Gameover
+
 ## Controls/Input
 
 ### Jellyfish
@@ -50,13 +52,15 @@ Lobby
 
 Gameplay
 
+Gameover
+
 ### Nodes/Sprites
 
 #### Entity (abstract superclass)
 
-Player
+Player-Jellyfish
 
-Enemy
+Enemy-Fishes
 
 #### WorldObject (abstract superclass)
 
@@ -75,15 +79,12 @@ Buttons
 
 ・[done]Make Jellyfish collide when hitting the walls
 
-・[open]Make the background auto move ahead
-
-・[wip]Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
-
-・[wip]Design the enemies' attack patterns and implement at least 2 patterns
+・[done]Create the fishes' vertical attack pattern
 
 ## Week 2 (7/20 - 7/24/2015) - finishing a playable build
 
-・[open]Implement the attack patterns and combine them(give Jellyfish some escaping ways)
+・[open]Implement the attack patterns(horizontal, follow, etc) and combine them
+・・Do not forget to give Jellyfish some escaping ways!!!
 
 ・[open]Make the player got killed when got hit by the enemy
 
@@ -91,7 +92,11 @@ Buttons
 
 ・[open]Update the player's highest score and the accumulative times of Death
 
-・[open]Add a gameover scene to show the highest score and the Death's times 
+・[open]Add a game-over scene to show the highest score and the Death's times
+
+・[open]Make the background auto move ahead
+
+・[wip]Design and create the backgrounds, Jellyfish(the player) and fishes(the enemy)
 
 ## Week 3 (7/27 - 7/31/2015) - finishing the multiplay mode
 
