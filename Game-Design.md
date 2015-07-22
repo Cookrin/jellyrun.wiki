@@ -96,6 +96,7 @@ Buttons
 ・[open]Update the player's highest score and the accumulative times of Death
 
 -----------By Friday
+
 ・[open]Show the highest score and the Death's times on the gameover scene
 
 ・[open]Make a bigger background and set the background move ahead
