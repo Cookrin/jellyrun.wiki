@@ -2,9 +2,11 @@
 ## Week 2 (7/20 - 7/24/2015)
 
 ###Description
-Make the Gameover Scene and trigger it. Create a branch called fishAttacks to create the fishes' several attack patterns and adjust the game balance by user testing. Polish the design of basic objects.
+
+Make the Gameover Scene and trigger it. Create the fishes' several attack patterns and adjust the game balance by user testing. Polish the design of basic objects.
 
 ### (Milestone for the week)
+
 ・Make the Gameover Scene(show scores and times of death)
 
 ・make the trigger of Gameover scene
@@ -12,6 +14,8 @@ Make the Gameover Scene and trigger it. Create a branch called fishAttacks to cr
 ・・When Jellyfish got hit
 
 ・・When Jellyfish falls behind and gets close to the left wall
+
+・Add Jellyfish's rotation action
 
 ・Add fishes' horizontal and follow attack patterns
 
@@ -26,38 +30,90 @@ Make the Gameover Scene and trigger it. Create a branch called fishAttacks to cr
 ・Add water reflection when touching the screen **after MVP**
 
 #2.  Daily Review
+
 ##2.1  Mon
+
 ###Liked -
 
+Just watch and do not interrupt test users' actions!
 
-###Learned -       
+###Learned -
 
+・Refined the fishes' vertical attack patterns and compacted the code
+
+・Created a smartFish(who tracks jellyfish)
+
+・Learned how to use the rotation action and the follow action
+
+・Learned the basic concepts of play testing
 
 ###Lacked -
+
+・Set the timing of the smartFish's appearance
+
+###Longed for -
+
+・Add the animation: the fishes will wave their tails when swimming
 
 ##2.2 Tue
 
 ###Liked -
 
+・The game Blek impressed me by using the power of gravity to create a unique experience.
+
 ###Learned -
+
+・Implement the horizontal attack patterns and adjust with vertical attacks
+
+・Added Jellyfish's rotation action when jellyfish moves
+
+・Learned how to use cocos2d::vector, ref(retain and release), and value
+
+・Set the camera to follow the jellyfish
 
 ###Lacked -
 
+・Make the Jellyfish rotate more naturally
+
 ###Longed for -
+
+・Add another fishes' attack pattern by using BezierTo
 
 ##2.3 Wed
+
 ###Liked -
 
+・The light effect in the game God of Light
+
 ###Learned -
+
+・Set the fishes' rotation of four directions
+
+・Made the player got killed when got hit by the enemy and trigger gameover
+
+・Learned from the Imposter Syndrome to not be overconfident or lack of confident, and the importance of getting feedback from others
 
 ###Lacked -
 
+・Fix the bug of the fishes' rotation of four directions
+
 ###Longed for -
 
+・Create Jellyfish animation when it appears on the screen
+
 ##2.4 Thu
+
 ###Liked -
 
 ###Learned -
+
+・Update the player's highest score and the accumulative times of Death
+
+・Create the gameover scene and show Scores and times of Death on it
+
+・Learn to use Bezier and create a Bezier attack pattern of fishes
+
+・Create the multi-layer background and make it move left in several speeds
 
 ###Lacked -
 
@@ -67,6 +123,8 @@ Make the Gameover Scene and trigger it. Create a branch called fishAttacks to cr
 ###Liked -
 
 ###Learned -
+
+・Learn to control the follow action and limit the follow area when the fish goes to the limitation of top, bottom and left
 
 ###Lacked -
 
