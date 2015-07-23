@@ -97,6 +97,8 @@ Just watch and do not interrupt test users' actions!
 
 ・Fix the bug of the fishes' rotation of four directions
 
+・Fix the bug of fish and Jelly's collision
+
 ###Longed for -
 
 ・Create Jellyfish animation when it appears on the screen
