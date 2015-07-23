@@ -109,13 +109,15 @@ Just watch and do not interrupt test users' actions!
 
 ###Learned -
 
-・Update the player's highest score and the accumulative times of Death
+・Create the multi-layer background and make it move right repeatedly in several speeds
+
+・Update the player's highest score (based on distance of Jelly moved) and the accumulative times of Death
 
 ・Create the gameover scene and show Scores and times of Death on it
 
 ・Learn to use Bezier and create a Bezier attack pattern of fishes
 
-・Create the multi-layer background and make it move left in several speeds
+・Fix the bug of rotation and position of blind fishes
 
 ###Lacked -
 
