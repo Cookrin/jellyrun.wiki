@@ -85,13 +85,13 @@ Buttons
 
 -----------By Wednesday
 
-・[wip]Implement the attack patterns(horizontal, follow, etc) and combine them
+・[done]Implement the attack patterns(horizontal, follow, etc) and combine them
 
 ・・Do not forget to give Jellyfish some escaping ways!!!
 
-・[wip]Make the player got killed when got hit by the enemy
+・[done]Make the player got killed when got hit by the enemy
 
-・[wip]Add a gameover scene and trigger it when the jellyfish dies
+・[done]Add a gameover scene and trigger it when the jellyfish dies
 
 ・[open]Update the player's highest score and the accumulative times of Death
 
