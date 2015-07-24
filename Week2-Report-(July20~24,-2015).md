@@ -154,6 +154,8 @@ Just watch and do not interrupt test users' actions!
 
 ・Create a smaller button to contact ME via Facebook, twitter, etc
 
+・・ContactMe Reference: [https://dribbble.com/dvclmn/projects/247494--Untitled-Photography](https://dribbble.com/dvclmn/projects/247494--Untitled-Photography)
+
 ・When Jellyfish runs over a certain distance, give a reaction to praise the user
 
 ・Add some light effect
