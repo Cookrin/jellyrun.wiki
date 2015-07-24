@@ -3,7 +3,7 @@
 
 ###Description
 
-Make the Gameover Scene and trigger it. Create the fishes' several attack patterns and adjust the game balance by user testing. Polish the design of basic objects.
+Accomplish the Single Play Mode. Make the Gameover Scene and trigger it. Create the fishes' several attack patterns and adjust the game balance by user testing. Polish the design of basic objects.
 
 ### (Milestone for the week)
 
@@ -31,7 +31,7 @@ Make the Gameover Scene and trigger it. Create the fishes' several attack patter
 
 #2.  Daily Review
 
-##2.1  Mon
+##2.1  Mon - Action
 
 ###Liked -
 
@@ -55,7 +55,7 @@ Just watch and do not interrupt test users' actions!
 
 ・Add the animation: the fishes will wave their tails when swimming
 
-##2.2 Tue
+##2.2 Tue - Action
 
 ###Liked -
 
@@ -79,7 +79,7 @@ Just watch and do not interrupt test users' actions!
 
 ・Add another fishes' attack pattern by using BezierTo
 
-##2.3 Wed
+##2.3 Wed - Rotation & Collision
 
 ###Liked -
 
@@ -103,17 +103,62 @@ Just watch and do not interrupt test users' actions!
 
 ・Create Jellyfish animation when it appears on the screen
 
-##2.4 Thu
+##2.4 Thu - Parallax Node
+
+###Liked -
+
+・SHIP YOUR PRODUCT FAST!
+
+###Learned -
+
+・Created the multi-layer background
+
+・make the parallaxNode move right repeatedly and its children move in several speeds
+
+###Lacked -
+・Fix the bug: there is a black line when go forward
+
+###Longed for -
+
+・Create a huge underwater scene and the camera will follow the Jellyfish **after the MVP** 
+
+・Let the fishes stop on the screen before they move to give users a hint about fishes' movement, by Ken's advice
+
+##2.5 Fri
 
 ###Liked -
 
 ###Learned -
 
-・Create the multi-layer background and make it move right repeatedly in several speeds
+・Create a gameover scene, in which the background is the snapshot of the GameScene
+
+・In the gameover scene, create a Continue by watching the game video Advertising button to continue playing the game
+
+・・Player can "CONTINUE" playing once by watching the the game video Advertising 
+
+・In the gameover scene, create a "PLAY AGAIN" button to start a new Single Play game
+
+・In the gameover scene, create a "NEW MULTIPLAY" button to start a new Multiplay game
 
 ・Update the player's highest score (based on distance of Jelly moved) and the accumulative times of Death
 
 ・Create the gameover scene and show Scores and times of Death on it
+
+###Lacked -
+
+###Longed for -
+
+・Create a smaller button to enter the leader board, which will show the ranking of users by their highest score
+
+・Create a smaller button to contact ME via facebook, twitter, etc
+
+・Add some light effect
+
+##2.5 Weekend - POLISH UI and FIX BUGS!
+
+###Liked -
+
+###Learned -
 
 ・Learn to use Bezier and create a Bezier attack pattern of fishes
 
@@ -122,17 +167,5 @@ Just watch and do not interrupt test users' actions!
 ###Lacked -
 
 ###Longed for -
-
-##2.5 Fri
-###Liked -
-
-###Learned -
-
-・Learn to control the follow action and limit the follow area when the fish goes to the limitation of top, bottom and left
-
-###Lacked -
-
-###Longed for -
-
 #3.  Week Review
 Did you accomplish your goals for the week?  Why or why not?
