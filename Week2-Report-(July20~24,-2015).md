@@ -1,9 +1,9 @@
 #1.  This week's plan
-## Week 2 (7/20 - 7/24/2015)
+## Accomplish the Single Play Mode in Week 2 (7/20 - 7/24/2015)
 
 ###Description
 
-Accomplish the Single Play Mode. Make the Gameover Scene and trigger it. Create the fishes' several attack patterns and adjust the game balance by user testing. Polish the design of basic objects.
+Make the Gameover Scene and trigger it. Create the fishes' several attack patterns and adjust the game balance by user testing. Polish the design of basic objects.
 
 ### (Milestone for the week)
 
@@ -124,7 +124,7 @@ Just watch and do not interrupt test users' actions!
 
 ・Let the fishes stop on the screen before they move to give users a hint about fishes' movement, by Ken's advice
 
-##2.5 Fri
+##2.5 Fri - GameOverScene
 
 ###Liked -
 
@@ -167,5 +167,7 @@ Just watch and do not interrupt test users' actions!
 ###Lacked -
 
 ###Longed for -
+
 #3.  Week Review
+
 Did you accomplish your goals for the week?  Why or why not?
