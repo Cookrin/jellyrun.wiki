@@ -159,6 +159,8 @@ Just watch and do not interrupt test users' actions!
 
 ・Create a smaller button to enter the leader board, which will show the ranking of users by their highest score
 
+・・Icon Reference: [https://www.iconfinder.com/icons/334326/achievement_announcement_cup_leaderboard_prize_trophy_win_winner_icon](https://www.iconfinder.com/icons/334326/achievement_announcement_cup_leaderboard_prize_trophy_win_winner_icon)
+
 ・Create a smaller button to contact ME via Facebook, twitter, etc
 
 ・・ContactMe Reference: [https://dribbble.com/dvclmn/projects/247494--Untitled-Photography](https://dribbble.com/dvclmn/projects/247494--Untitled-Photography)
