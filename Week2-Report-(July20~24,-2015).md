@@ -144,13 +144,17 @@ Just watch and do not interrupt test users' actions!
 
 ・Create the gameover scene and show Scores and times of Death on it
 
+・Draw a white line under the highScoreLabel and totalDeathLabel to divide the label and the updated numbers
+
 ###Lacked -
 
 ###Longed for -
 
 ・Create a smaller button to enter the leader board, which will show the ranking of users by their highest score
 
-・Create a smaller button to contact ME via facebook, twitter, etc
+・Create a smaller button to contact ME via Facebook, twitter, etc
+
+・When Jellyfish runs over a certain distance, give a reaction to praise the user
 
 ・Add some light effect
 
