@@ -193,6 +193,8 @@ Just watch and do not interrupt test users' actions!
 
 ・・Reference: material design and [http://iphone.appstorm.net/reviews/games-reviews/olo-multiplayer-done-right/](http://iphone.appstorm.net/reviews/games-reviews/olo-multiplayer-done-right/)
 
+・Language resolution -- Watch how Ken realized it
+
 #3.  Week Review
 
 Did you accomplish your goals for the week?  Why or why not?
