@@ -138,14 +138,18 @@ Just watch and do not interrupt test users' actions!
 
 ・・Icon References: 
 
-・・・[https://www.iconfinder.com/icons/453376/control_movie_multimedia_play_player_start_video_icon#size=128](https://www.iconfinder.com/icons/453376/control_movie_multimedia_play_player_start_video_icon#size=128)
+[https://www.iconfinder.com/icons/453376/control_movie_multimedia_play_player_start_video_icon#size=128](https://www.iconfinder.com/icons/453376/control_movie_multimedia_play_player_start_video_icon#size=128)
 
-・・・[https://www.iconfinder.com/icons/357575/control_crisp_media_movie_multimedia_on_outline_play_play_button_player_push_shape_video_watch_icon](https://www.iconfinder.com/icons/357575/control_crisp_media_movie_multimedia_on_outline_play_play_button_player_push_shape_video_watch_icon)
+[https://www.iconfinder.com/icons/357575/control_crisp_media_movie_multimedia_on_outline_play_play_button_player_push_shape_video_watch_icon](https://www.iconfinder.com/icons/357575/control_crisp_media_movie_multimedia_on_outline_play_play_button_player_push_shape_video_watch_icon)
 
 ・In the gameover scene, create a "PLAY AGAIN" button to start a new Single Play game
 ・・PlayAgain Button Reference: [http://simpleicon.com/return_arrow.html](http://simpleicon.com/return_arrow.html)
 
 ・In the gameover scene, create a "NEW MULTIPLAY" button to start a new Multiplay game
+
+・・Icon Reference: 
+
+[http://iphone.appstorm.net/reviews/games-reviews/olo-multiplayer-done-right/](http://iphone.appstorm.net/reviews/games-reviews/olo-multiplayer-done-right/)
 
 ・Update the player's highest score (based on distance of Jelly moved) and the accumulative times of Death
 
@@ -162,6 +166,8 @@ Just watch and do not interrupt test users' actions!
 ・・Icon Reference: [https://www.iconfinder.com/icons/334326/achievement_announcement_cup_leaderboard_prize_trophy_win_winner_icon](https://www.iconfinder.com/icons/334326/achievement_announcement_cup_leaderboard_prize_trophy_win_winner_icon)
 
 ・Create a smaller button to contact ME via Facebook, twitter, etc
+
+・・Author: http://www.christophervlombardi.com/
 
 ・・ContactMe Reference: [https://dribbble.com/dvclmn/projects/247494--Untitled-Photography](https://dribbble.com/dvclmn/projects/247494--Untitled-Photography)
 
