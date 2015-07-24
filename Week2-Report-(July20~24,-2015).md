@@ -136,8 +136,13 @@ Just watch and do not interrupt test users' actions!
 
 ・・Player can "CONTINUE" playing once by watching the the game video Advertising 
 
-・In the gameover scene, create a "PLAY AGAIN" button to start a new Single Play game
+・・Icon References: 
 
+・・・[https://www.iconfinder.com/icons/453376/control_movie_multimedia_play_player_start_video_icon#size=128](https://www.iconfinder.com/icons/453376/control_movie_multimedia_play_player_start_video_icon#size=128)
+
+・・・[https://www.iconfinder.com/icons/357575/control_crisp_media_movie_multimedia_on_outline_play_play_button_player_push_shape_video_watch_icon](https://www.iconfinder.com/icons/357575/control_crisp_media_movie_multimedia_on_outline_play_play_button_player_push_shape_video_watch_icon)
+
+・In the gameover scene, create a "PLAY AGAIN" button to start a new Single Play game
 ・・PlayAgain Button Reference: [http://simpleicon.com/return_arrow.html](http://simpleicon.com/return_arrow.html)
 
 ・In the gameover scene, create a "NEW MULTIPLAY" button to start a new Multiplay game
