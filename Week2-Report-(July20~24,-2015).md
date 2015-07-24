@@ -198,3 +198,10 @@ Just watch and do not interrupt test users' actions!
 #3.  Week Review
 
 Did you accomplish your goals for the week?  Why or why not?
+
+
+# References
+
+The default and info icon image I may use later
+
+http://synermous.com/
