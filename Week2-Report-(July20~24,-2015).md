@@ -161,6 +161,16 @@ Just watch and do not interrupt test users' actions!
 
 ###Longed for -
 
+・Feedback of the Play testing
+
+・・Let the fishes stay on the screen for one second, and then they move fast (Ben, Ken)
+
+・・Make a control panel when you tab the screen (Shota) 
+
+・・In tutorial, tell the user how to move by using transparent arrow and show Jellyfish's moving path when they give an action
+
+・In tutorial, teach users about every fish attack pattern separately
+
 ・Create a smaller button to enter the leader board, which will show the ranking of users by their highest score
 
 ・・Icon Reference: [https://www.iconfinder.com/icons/334326/achievement_announcement_cup_leaderboard_prize_trophy_win_winner_icon](https://www.iconfinder.com/icons/334326/achievement_announcement_cup_leaderboard_prize_trophy_win_winner_icon)
