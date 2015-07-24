@@ -138,6 +138,8 @@ Just watch and do not interrupt test users' actions!
 
 ・In the gameover scene, create a "PLAY AGAIN" button to start a new Single Play game
 
+・・PlayAgain Button Reference: [http://simpleicon.com/return_arrow.html](http://simpleicon.com/return_arrow.html)
+
 ・In the gameover scene, create a "NEW MULTIPLAY" button to start a new Multiplay game
 
 ・Update the player's highest score (based on distance of Jelly moved) and the accumulative times of Death
