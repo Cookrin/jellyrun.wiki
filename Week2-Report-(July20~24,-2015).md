@@ -1,5 +1,5 @@
 #1.  This week's plan
-## Accomplish the Single Play Mode in Week 2 (7/20 - 7/24/2015)
+## Accomplish the Single Play Mode
 
 ###Description
 
