@@ -128,6 +128,8 @@ Just watch and do not interrupt test users' actions!
 
 ###Liked -
 
+I played a fishing game called Buyudaren 3 and its background and 3D fishes' movements were really cool.
+
 ###Learned -
 
 ・Create a gameover scene, in which the background is the snapshot of the GameScene
@@ -159,6 +161,8 @@ Just watch and do not interrupt test users' actions!
 
 ###Lacked -
 
+・Fixing the bug: the best score doesn't work
+
 ###Longed for -
 
 ・Feedback of the Play testing
@@ -185,29 +189,12 @@ Just watch and do not interrupt test users' actions!
 
 ・Add some light effect
 
-##2.5 Weekend - POLISH UI and FIX BUGS!
-
-###Liked -
-
-###Learned -
-
-・Learn to use Bezier and create a Bezier attack pattern of fishes
-
-・Fix the bug of rotation and position of blind fishes
-
-###Lacked -
-
-###Longed for -
-
-・Color Design
-
-・・Reference: material design and [http://iphone.appstorm.net/reviews/games-reviews/olo-multiplayer-done-right/](http://iphone.appstorm.net/reviews/games-reviews/olo-multiplayer-done-right/)
-
-・Language resolution -- Watch how Ken realized it
 
 #3.  Week Review
 
 Did you accomplish your goals for the week?  Why or why not?
+
+Yes. Because I changed the scope, cut down the feature of moving camera in a huge underwater scene and focus on the core play loop. I got idea of improving my game play from the play testing and considered the necessary animations.
 
 
 # References
