@@ -21,19 +21,21 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ###Liked -
 
-
+・The map background in Two dots are simple and cool and I wanna create my game background like it.
 
 ###Learned -
 
-・
+・Used rect to realize Jellyfish and fishes' collision
+
+・Used user data manager to record the best score and death time
 
 ###Lacked -
 
-・
+・Fix the bug: best score
 
 ###Longed for -
 
-・
+・Use a cute font
 
 ##2.2 Tue - Tune the Actions
 
@@ -43,7 +45,13 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ###Learned -
 
-・
+・Fix the bug: fishes' rotation
+
+・Fix the bug: Jellyfish's rotation
+
+・Change the fishes' speed to make it easy to play
+
+・Refine the buttons' position to make it easy to touch the continue button
 
 ###Lacked -
 
