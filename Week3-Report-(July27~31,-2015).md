@@ -116,3 +116,6 @@ Did you accomplish your goals for the week?  Why or why not?
 
 # References
 
+underwater background
+
+http://graphicriver.net/item/under-water-game-background/11037628
