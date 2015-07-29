@@ -97,15 +97,21 @@ Buttons
 
 ## Week 3 (7/27 - 7/31/2015) - finishing the multiplay mode
 
-・[open]Refine the single play mode
+・[wip]Refine the single play mode
 
-・[open]Add the multiplay mode
+・[wip]Add the multiplay mode
 
 ・・Create the SceneManager and JSONPacker
 
-・・Get one player's Jellyfish position and show its Sprite Jelly on another player's gameScene
+・・Get one player's Jellyfish position and show its Sprite Jelly on the other player's gameScene
 
 ・・Fishes' movements are the same on both two players' gameScene 
+
+・・The game is not over until two players all die
+
+・・・When one player died(fishHitJelly),  he/she can watch the other player playing
+
+・・Get scores of two players and show it by pop-up
 
 ・[open]Implement the user test
 
