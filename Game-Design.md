@@ -83,44 +83,38 @@ Buttons
 
 ## Week 2 (7/20 - 7/24/2015) - finishing a playable build
 
------------By Wednesday
-
 ・[done]Implement the attack patterns(horizontal, follow, etc) and combine them
-
-・・Do not forget to give Jellyfish some escaping ways!!!
 
 ・[done]Make the player got killed when got hit by the enemy
 
 ・[done]Add a gameover scene and trigger it when the jellyfish dies
 
-・[open]Update the player's highest score and the accumulative times of Death
+・[done]Update the player's highest score and the accumulative times of Death
 
------------By Friday
+・[done]Show the highest score and the Death's times on the gameover scene
 
-・[open]Show the highest score and the Death's times on the gameover scene
-
-・[open]Make a bigger background and set the background move ahead
-
-・[open]Set the camera following the Jellyfish and limit it when closing to its topline, leftline and bottomline
-
-・[open]Make Jellyfish got killed when stay behind
-
------------by Weekend
-
-・[wip]Design and polish the backgrounds, Jellyfish(the player) and fishes(the enemy)
-
+・[done]Make a bigger background and set the background move ahead
 
 ## Week 3 (7/27 - 7/31/2015) - finishing the multiplay mode
 
-・[open]Implement the user test of single player mode and determine how to improve
+・[open]Refine the single play mode
 
 ・[open]Add the multiplay mode
+
+・・Create the SceneManager and JSONPacker
+
+・・Get one player's Jellyfish position and show its Sprite Jelly on another player's gameScene
+
+・・Fishes' movements are the same on both two players' gameScene 
+
+・[open]Implement the user test
+
+・[wip]Design and polish the backgrounds, Jellyfish(the player) and fishes(the enemy)
+## Week 4 (8/3 - 8/7/2015) - finishing polishing the game
 
 ・[open]Make the Tutorial
 
 ・[open]Create App Icon
-
-## Week 4 (8/3 - 8/7/2015) - finishing polishing the game
 
 ・[open]Implement the user test
 
