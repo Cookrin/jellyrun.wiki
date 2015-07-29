@@ -7,6 +7,8 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ### (Milestone for the week)
 
+・Create the Multiplay Mode
+
 ・Fix the bug of Jellyfish's rotation
 
 ・Improve the Jellyfish and fishes' collision
@@ -37,11 +39,74 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ・Use a cute font
 
-##2.2 Tue - Tune the Actions
+##2.2 Tue - 
 
 ###Liked -
 
 ・
+
+###Learned -
+
+・Create the Scene Manager to control networking and invitations
+
+###Lacked -
+
+ N/A
+
+###Longed for -
+
+・Refine the UI of peerList
+
+##2.3 Wed - Multiplay Mode
+
+###Liked -
+
+・
+
+###Learned -
+
+、create JSONPacker
+
+・initializer lists
+
+・heap and stack variables
+
+・parameter passing
+
+・const correctness
+
+・casting
+
+###Lacked -
+
+・
+
+###Longed for -
+
+・Refine the code by using static_cast or dynamic_cast
+
+・refine the code by using const
+
+##2.4 Thu - Multiplay Mode
+
+###Liked -
+
+・
+
+###Learned -
+
+
+###Lacked -
+
+・
+
+###Longed for -
+
+・
+
+##2.5 Fri - Tune the Actions
+
+###Liked -
 
 ###Learned -
 
@@ -55,56 +120,6 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ###Lacked -
 
-・
-
-###Longed for -
-
-・
-
-##2.3 Wed - Multiplay Mode
-
-###Liked -
-
-・
-
-###Learned -
-
-・
-
-###Lacked -
-
-・
-
-###Longed for -
-
-・
-
-##2.4 Thu - Multiplay Mode
-
-###Liked -
-
-・
-
-###Learned -
-
-・
-
-###Lacked -
-
-・
-
-###Longed for -
-
-・
-
-##2.5 Fri - Multiplay Mode
-
-###Liked -
-
-###Learned -
-
-###Lacked -
-
 ###Longed for -
 
 
@@ -115,6 +130,10 @@ Did you accomplish your goals for the week?  Why or why not?
 
 
 # References
+
+Spry JSON Primer
+
+http://adobe.github.io/Spry/articles/json_primer/json_primer.html
 
 underwater background
 
