@@ -118,6 +118,10 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ・Refine the buttons' position to make it easy to touch the continue button
 
+・Make the blindFishes appear on the edge of the screen
+
+・Fish from the same side can sequence max 3 times
+
 ###Lacked -
 
 ###Longed for -
