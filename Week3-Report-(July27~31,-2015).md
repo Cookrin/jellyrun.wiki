@@ -1,5 +1,5 @@
 #1.  This week's plan
-## Fix the Core-loop Bugs and Accomplish the Multiplay Mode.
+## Fix the Core-loop Bugs and create the Multiplay Mode to accomplish MVP.
 
 ###Description
 
