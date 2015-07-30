@@ -142,3 +142,7 @@ http://adobe.github.io/Spry/articles/json_primer/json_primer.html
 underwater background
 
 http://graphicriver.net/item/under-water-game-background/11037628
+
+JellyFish
+
+http://graphicriver.net/item/colored-jellyfish/12071676
