@@ -49,6 +49,8 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ・Create the Scene Manager to control networking and invitations
 
+・update iOS frameworks
+
 ###Lacked -
 
  N/A
@@ -95,6 +97,7 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ###Learned -
 
+・Send and get the jellyfish's position and show it on peer's game scene
 
 ###Lacked -
 
@@ -110,28 +113,23 @@ Fix the bugs of jellyfish's and fishes' rotation and other actions, and adjust t
 
 ###Learned -
 
-・Fix the bug: fishes' rotation
-
-・Fix the bug: Jellyfish's rotation
-
-・Change the fishes' speed to make it easy to play
-
-・Refine the buttons' position to make it easy to touch the continue button
-
-・Make the blindFishes appear on the edge of the screen
-
-・Fish from the same side can sequence max 3 times
+・Send and get the blindFishes start position and end position data and set them on the peer's game scene
 
 ###Lacked -
 
 ###Longed for -
 
+・Make the blindFishes appear on the edge of the screen
+
+・Fish from the same side can sequence max 3 times
 
 #3.  Week Review
 
 Did you accomplish your goals for the week?  Why or why not?
 
+No. I planed to refine the objects actions but do not have time to do it.
 
+The multiplay mode is harder than I thought and there are some bugs need to be fixed next week
 
 # References
 
