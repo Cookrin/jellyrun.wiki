@@ -22,22 +22,45 @@ submit the MVP app to the Appstore
 
 ###Liked -
 
+・Build the icon simply only by character or symbol
+
 ###Learned -
+
+・Created the icons
+
+・Refined the jellyfish's position, rotation and scale
 
 ###Lacked -
 
+・Make the objects with different sizes for other solutions
+
 ###Longed for -
 
+・Build the animation of Jellyfish's death
 
 ##2.2  Tue - Fix the Bugs
 
 ###Liked -
 
+
+
 ###Learned -
+
+・Created the bubble particle
 
 ・Check the requirements of submitting apps to the Appstore
 
+・Refined the rand method
+
+・Fixed the bug of launchImage of Landscape
+
+・Put the Bubble particle behind the rock
+
+・Resized the objects for other solutions
+
 ###Lacked -
+
+・Create the pause scene
 
 ###Longed for -
 
@@ -50,8 +73,6 @@ submit the MVP app to the Appstore
 
 ・Finish fixing the bug in multiplay mode
 
-・Create the icons
-
 ・Refine the Lobby and GameOver scenes
 
 ・Write the app's description and take 4 screenshots
@@ -59,5 +80,9 @@ submit the MVP app to the Appstore
 ・Learn how to submit the app and do it
 
 ###Lacked -
+
+・fix the bug of gameOver logic
+
+・gameOverScene in multiplay mode
 
 ###Longed for -
